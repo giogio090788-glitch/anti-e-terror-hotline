@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anti E-Terror Hotline</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 2rem; background:#f5f5f5; }
+        h1 { color:#333; }
+        form { background:#fff; padding:1.5rem; border-radius:8px; max-width:600px; }
+        label { display:block; margin-top:1rem; }
+        input, textarea { width:100%; padding:0.5rem; margin-top:0.25rem; }
+        button { margin-top:1rem; padding:0.75rem 1.5rem; }
+        .link-button { background:none;border:none;color:blue;text-decoration:underline;cursor:pointer;font-size:1rem; }
+    </style>
+</head>
+<body>
+    <h1>Anti E-Terror Hotline</h1>
+    <p>If you are being doxxed or threatened online, please provide as much information as possible so our team can respond.</p>
+    <form id="hotlineForm">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username">
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+
+        <label for="extension">Extension (if any):</label>
+        <input type="text" id="extension" name="extension">
+
+        <label for="details">Details of Threat:</label>
+        <textarea id="details" name="details" rows="5"></textarea>
+
+        <button type="submit">Submit Report</button>
+    </form>
+    <p>Want to <strong>join us</strong> and help fight e-terror?</p>
+    <button class="link-button" onclick="location.href='test.html'">Take the Ethical Hacking Test</button>
+
+    <script>
+        document.getElementById('hotlineForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your report. Our team will review and contact you if necessary.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
